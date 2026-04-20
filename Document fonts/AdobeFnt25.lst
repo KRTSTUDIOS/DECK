@@ -1,0 +1,108 @@
+%!Adobe-FontList 1.25
+%Locale:0x412
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:911Porscha
+FamilyName:911 Porscha
+StyleName:Regular
+FullName:911 Porscha
+MenuName:911 Porscha
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:D:\Desktop\KOHORT deck Folder\Document fonts\911porschav3.ttf
+DataFormat:sfntData
+hasSVG:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:25148
+FileModTime:1425512142
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,911 Porscha
+NameArray:0,Win,1,911 Porscha
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:HelveticaNeue-Bold
+FamilyName:Helvetica Neue
+StyleName:Bold
+FullName:Helvetica Neue Bold
+MenuName:Helvetica Neue
+StyleBits:2
+FamilyNameNative:Helvetica Neue
+StyleNameNative:Bold
+FullNameNative:Helvetica Neue Bold
+WritingScript:Cyrillic
+OutlineFileName:D:\Desktop\KOHORT deck Folder\Document fonts\HelveticaNeueBold_0.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+hasSVG:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:609908
+FileModTime:1644058854
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Helvetica Neue Bold
+NameArray:0,Win,1,Helvetica Neue
+NameArray:0,Win,16,Helvetica Neue
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Type1
+FontName:MinionPro-Regular
+FamilyName:Minion Pro
+StyleName:Regular
+FullName:Minion Pro
+MenuName:Minion Pro
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:D:\Desktop\KOHORT deck Folder\Document fonts\MinionPro-Regular.otf
+DataFormat:sfntData
+UsesStandardEncoding:yes
+isCFF:yes
+hasSVG:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:218640
+FileModTime:1762352333
+WeightClass:400
+WidthClass:5
+AngleClass:0
+DesignSize:110
+NameArray:0,Mac,4,Minion Pro
+NameArray:0,Win,1,Minion Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TimesNewRomanPS-ItalicMT
+FamilyName:Times New Roman
+StyleName:Italic
+FullName:Times New Roman Italic
+MenuName:Times New Roman
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:D:\Desktop\KOHORT deck Folder\Document fonts\timesi.ttf
+DataFormat:sfntData
+hasSVG:no
+hasCOLR:no
+VariableFontType:NonVariableFont
+FileLength:940288
+FileModTime:1575713307
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Times New Roman Italic
+NameArray:0,Win,1,Times New Roman
+%EndFont
+
